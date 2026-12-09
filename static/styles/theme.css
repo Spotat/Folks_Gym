@@ -1,0 +1,13 @@
+:root[data-theme="light"] body { background: var(--color-section-banner); }
+:root[data-theme="light"] .hero-shade { background: linear-gradient(90deg, rgba(16,20,18,.9), rgba(16,20,18,.57) 58%, rgba(16,20,18,.22)), linear-gradient(0deg, rgba(16,20,18,.42), transparent 42%); }
+:root[data-theme="light"] .hero-copy > p, :root[data-theme="light"] .hero-proof { color: #f2f6f1; }
+:root[data-theme="light"] .hero h1, :root[data-theme="light"] .hero .btn-outline, :root[data-theme="light"] .contact-hero h1 { color: #fff; }
+:root[data-theme="light"] .hero .eyebrow, :root[data-theme="light"] .hero .accent-text, :root[data-theme="light"] .hero-stamp strong, :root[data-theme="light"] .contact-hero .eyebrow, :root[data-theme="light"] .contact-hero .accent-text { filter: brightness(1.65); }
+:root[data-theme="light"] .hero .btn-outline { border-color: rgba(255,255,255,.5); }
+:root[data-theme="light"] .btn-outline { border-color: rgba(32,42,36,.32); }
+:root[data-theme="light"] .contact-hero .breadcrumbs { color: rgba(255,255,255,.85); }
+:root[data-theme="light"] .schedule-panel { color: var(--color-white); }
+:root[data-theme="light"] .schedule-panel h2, :root[data-theme="light"] .schedule-panel h3 { color: var(--color-white); }
+:root[data-theme="light"] .schedule-panel p { color: var(--color-paper); }
+:root[data-theme="light"] .schedule-panel .btn-solid { color: #fff; }
+:root[data-theme="light"] .pricing-card, :root[data-theme="light"] .quality-card, :root[data-theme="light"] .class-card, :root[data-theme="light"] .community-card { border: 1px solid var(--color-line); }
