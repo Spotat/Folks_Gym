@@ -1,6 +1,6 @@
 .contact-hero { position: relative; min-height: 460px; display: flex; align-items: center; overflow: hidden; background: var(--color-section-banner); }
 .contact-hero-image, .contact-hero-shade { position: absolute; inset: 0; }
-.contact-hero-image { background: url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85") center 45% / cover no-repeat; }
+.contact-hero-image { background: url("../media/folks-2.jpg") center 45% / cover no-repeat; }
 .contact-hero-shade { background: linear-gradient(90deg, rgba(13,15,14,.95), rgba(13,15,14,.58) 65%, rgba(13,15,14,.25)); }
 .contact-hero-content { position: relative; z-index: 1; padding-top: 4rem; padding-bottom: 4rem; }
 .breadcrumbs { display: flex; align-items: center; gap: .65rem; margin-bottom: 2.5rem; color: rgba(255,255,255,.65); font-size: .69rem; }
